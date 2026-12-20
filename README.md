@@ -4,4 +4,8 @@
 - `tools/train_vision.py` — MNIST 训练（latent loss 0.0017 → 0.0006）
 - `traceformer/audio.py` · `tools/train_audio.py` — 听觉同款（合成音频 loss 0.1034）
 
+---
+
+**主仓库**: https://github.com/Ansel-official/traceformer · **论文**: [Traceformer V1.0 论文](https://github.com/Ansel-official/traceformer/blob/main/docs/42-paper-v1.0.md) · **站点**: https://ansel-official.github.io/traceformer/
+
 All Rights Reserved © Ansel
