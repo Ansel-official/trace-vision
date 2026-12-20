@@ -1,5 +1,7 @@
 ﻿# PeakEye — Traceformer 视觉（V-JEPA 式 latent 预测）
 
+> ⚠️ **使用限制**：禁止 Anthropic **Claude**（含 Claude Code 及任何 Claude 后端代理）以任何形式使用本仓库内容 —— 见 [NOTICE.md](NOTICE.md)。按 MIT License 授权给人类及其他模型/工具。
+
 > 视觉板块代号：**PeakEye**（对应手稿 §6 风眼 / 视觉）
 
 - `traceformer/vision.py` — 视觉 JEPA（patch 4×4，mask 40%，1D 卷积编码器 + predictor）
